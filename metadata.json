@@ -1,0 +1,5 @@
+
+{
+  "name": "Gemini Stock Predictor",
+  "description": "An AI-powered stock analysis tool that provides simulated historical performance, profit/loss analysis, and future predictions for various companies using Google's Gemini API."
+}
